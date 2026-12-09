@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Kyro developer profile">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d19"/><stop offset=".58" stop-color="#111b35"/><stop offset="1" stop-color="#211333"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#54e7ff"/><stop offset=".52" stop-color="#8d83ff"/><stop offset="1" stop-color="#ff79c6"/></linearGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#91a8d7" stroke-opacity=".09"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="340" rx="24" fill="url(#bg)"/><rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+<circle cx="1010" cy="90" r="130" fill="#7967ff" opacity=".18" filter="url(#blur)"/><circle cx="1110" cy="270" r="120" fill="#36dff3" opacity=".12" filter="url(#blur)"/>
+<path d="M720 0L870 0L570 340L420 340Z" fill="#7b73ff" opacity=".035"/>
+<path d="M0 278C240 220 380 342 610 270S960 190 1200 255" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".55"/>
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".85">
+ <rect x="930" y="95" width="170" height="128" rx="16" opacity=".55"/>
+ <path d="M951 124h48m-48 24h92m-92 24h72M1034 205l18-18 18 18 18-18" />
+ <path d="M850 125l-22 22 22 22M880 169h28"/>
+</g>
+<text x="78" y="94" fill="#82eaff" font-family="monospace" font-size="17" letter-spacing="4">SOFTWARE DEVELOPER IN PROGRESS</text>
+<text x="72" y="192" fill="#f3f6ff" font-family="Arial,Helvetica,sans-serif" font-size="88" font-weight="700">KYRO</text>
+<rect x="80" y="218" width="82" height="4" rx="2" fill="url(#accent)"/>
+<text x="80" y="265" fill="#c1cce5" font-family="Arial,Helvetica,sans-serif" font-size="23">Learning by building. Improving through open source.</text>
+<text x="80" y="305" fill="#8495bb" font-family="monospace" font-size="13" letter-spacing="2">JAVASCRIPT   TYPESCRIPT   PYTHON   WEB DEVELOPMENT</text>
+</svg>
