@@ -178,5 +178,5 @@ The source repository is private and is not available for public browsing.
 </div>
 
 <div align="center">
-<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by — keep building and keep learning">
+<img src="assets/footer-loop.gif" width="100%" alt="Thanks for stopping by — keep building and keep learning">
 </div>
