@@ -97,6 +97,9 @@ Contributions are welcome. If you have improvements, explanations, or solutions 
 </td>
 <td width="50%" valign="top">
 
+</td>
+</tr>
+</table>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
