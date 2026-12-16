@@ -92,22 +92,11 @@ A collection of Advent of Code JavaScript solutions, examples, and learning refe
 
 Contributions are welcome. If you have improvements, explanations, or solutions to share, please contribute!
 
-[Explore the repository](https://github.com/its-me-kyro/AoC)
+[Explore the repository](https://github.com/its-me-kyro/AdventOfCOde)
 
 </td>
 <td width="50%" valign="top">
 
-### KyroPad
-
-**Private repository**
-
-A lightweight offline Windows editor project built with Rust and Slint, with a focus on a simple interface and modest hardware requirements.
-
-The source repository is private and is not available for public browsing.
-
-</td>
-</tr>
-</table>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
