@@ -7,7 +7,7 @@
   <a href="https://taap.it/kyro"><img src="https://img.shields.io/badge/Links-Kyro-243b63?style=for-the-badge&logo=linktree&logoColor=white" alt="Personal links"></a>
   <a href="mailto:hi.kyro@tuta.io"><img src="https://img.shields.io/badge/Contact-Email-51417d?style=for-the-badge&logo=tuta&logoColor=white" alt="Email"></a>
 </p>
-![Profile Views](https://komarev.com/ghpvc/?username=its-me-kyro&label=Profile%20Views&color=0D8BFF&style=for-the-badge)
+![](https://hit.yhype.me/github/profile?account_id=270045503)
 
 **Learning through projects, experimentation, and open source.**
 
