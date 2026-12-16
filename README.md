@@ -6,7 +6,7 @@
   <a href="https://github.com/its-me-kyro"><img src="https://img.shields.io/badge/GitHub-its--me--kyro-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://taap.it/kyro"><img src="https://img.shields.io/badge/Links-Kyro-243b63?style=for-the-badge&logo=linktree&logoColor=white" alt="Personal links"></a>
   <a href="mailto:hi.kyro@tuta.io"><img src="https://img.shields.io/badge/Contact-Email-51417d?style=for-the-badge&logo=tuta&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2Fits-me-kyro%3Fusername%3Dits-me-kyro&label=Profile%20Views&color=111827&labelColor=243b63&style=for-the-badge" alt="Profile views">
+  ![Profile Views](https://komarev.com/ghpvc/?username=its-me-kyro&label=Profile%20Views&color=8A2BE2&style=for-the-badge)
 </p>
 
 **Learning through projects, experimentation, and open source.**
